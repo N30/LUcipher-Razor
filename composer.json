@@ -1,0 +1,24 @@
+{
+	"name": "all1/lu_razor",
+	"description": "",
+	"type": "library",
+	"version": "1.0",
+	"license": "proprietary",
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"All1\\LuRazor\\": "src/",
+			"All1\\LuRazor\\Tests\\": "tests/",
+			"All1\\LuRazor\\Database\\Factories\\": "database/factories/",
+			"All1\\LuRazor\\Database\\Seeders\\": "database/seeders/"
+		}
+	},
+	"minimum-stability": "stable",
+	"extra": {
+		"laravel": {
+			"providers": [
+				"All1\\LuRazor\\Providers\\LuRazorServiceProvider"
+			]
+		}
+	}
+}
